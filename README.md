@@ -80,14 +80,14 @@ Day는 학습 순서를 구분하는 이름입니다. 현재 Day의 테스트와
 
 | Day | 주제 | 먼저 읽을 교재 | 확인 명령 |
 | ---: | --- | --- | --- |
-| 1 | LLM과 GPT 기본 개념 (코드 없음) | 1장 전체(1.1~1.8) | `python tools/selfcheck.py --day 1` |
-| 2 | byte-level BPE | 2.1~2.5 | `python tools/selfcheck.py --day 2` |
-| 3 | Next-token Dataset과 Embedding | 2.6~2.8 | `python tools/selfcheck.py --day 3` |
-| 4 | Single-head Attention | 3.1~3.4, 3.5.1 | `python tools/selfcheck.py --day 4` |
-| 5 | Causal Multi-Head Attention | 3.5.2~3.5.3, 3.6 | `python tools/selfcheck.py --day 5` |
-| 6 | LayerNorm, FeedForward, TransformerBlock | 4.1~4.5 | `python tools/selfcheck.py --day 6` |
-| 7 | GPTModel, loss, greedy generation, Smoke 실행 | 4.6~4.7, 5.1.1~5.1.3, 5.2, 5.4 | `python tools/selfcheck.py --day 7 --trace` |
-| 8 | 감성 분류 head, Light 실행, 여건에 따른 Basic 확장 | 6.1~6.3, 6.5~6.7 | `python tools/selfcheck.py --day 8` |
+| 1 | LLM과 GPT 기본 개념 (코드 없음) | 1장 전체(1.1\~1.8) | `python tools/selfcheck.py --day 1` |
+| 2 | byte-level BPE | 2.1\~2.5 | `python tools/selfcheck.py --day 2` |
+| 3 | Next-token Dataset과 Embedding | 2.6\~2.8 | `python tools/selfcheck.py --day 3` |
+| 4 | Single-head Attention | 3.1\~3.4, 3.5.1 | `python tools/selfcheck.py --day 4` |
+| 5 | Causal Multi-Head Attention | 3.5.2\~3.5.3, 3.6 | `python tools/selfcheck.py --day 5` |
+| 6 | LayerNorm, FeedForward, TransformerBlock | 4.1\~4.5 | `python tools/selfcheck.py --day 6` |
+| 7 | GPTModel, loss, greedy generation, Smoke 실행 | 4.6\~4.7, 5.1.1\~5.1.3, 5.2, 5.4 | `python tools/selfcheck.py --day 7 --trace` |
+| 8 | 감성 분류 head, Light 실행, 여건에 따른 Basic 확장 | 6.1\~6.3, 6.5\~6.7 | `python tools/selfcheck.py --day 8` |
 
 Day 1의 교재 1장 읽기 안내와 참고 자료(영상, 인터랙티브 시각화, 한국어 자료)는 과제 문서 7.1절에 있습니다. 모든 Day를 마치면 `python tools/selfcheck.py --all`로 전체 테스트를 확인하고 `REPORT.md`를 완성합니다.
 
